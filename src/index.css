@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bgPrimary: #0B0F19;
+  --color-bgSecondary: #121826;
+  --color-accentGold: #F59E0B;
+  --color-accentPurple: #8B5CF6;
+  --color-accentCyan: #22D3EE;
+  --color-textPrimary: #F8FAFC;
+  --color-textSecondary: #94A3B8;
+
+  --font-sans: 'Outfit', 'Inter', sans-serif;
+
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --shadow-glassGold: 0 8px 32px 0 rgba(245, 158, 11, 0.08);
+  --shadow-glassCyan: 0 8px 32px 0 rgba(34, 211, 238, 0.08);
+  --shadow-glassPurple: 0 8px 32px 0 rgba(139, 92, 246, 0.08);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bgPrimary);
+    color: var(--color-textPrimary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Premium Utilities */
+.glass-card {
+  background: rgba(18, 24, 38, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glass-nav {
+  background: rgba(11, 15, 25, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F2937;
+  border-radius: 9999px;
+  border: 2px solid #0B0F19;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8B5CF6; /* Accent Purple */
+}
+
+/* Glowing text effects */
+.glow-text-cyan {
+  text-shadow: 0 0 20px rgba(34, 211, 238, 0.3);
+}
+
+.glow-text-purple {
+  text-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+}
+
+.glow-text-gold {
+  text-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+}
+
+/* Floating animation */
+@keyframes float {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(180deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(360deg);
+  }
+}
+
+.animate-float-slow {
+  animation: float 25s infinite ease-in-out;
+}
+
+.animate-float-medium {
+  animation: float 18s infinite ease-in-out;
+}
+
+.animate-float-fast {
+  animation: float 12s infinite ease-in-out;
+}
