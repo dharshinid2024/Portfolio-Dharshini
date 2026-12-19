@@ -714,7 +714,7 @@ export default function App() {
               {/* Internship 2 */}
               <div className="relative p-8 rounded-2xl glass-card border-accentPurple/20 bg-gradient-to-br from-bgSecondary via-bgSecondary to-accentPurple/5 group">
                 <div className="absolute top-4 right-4 px-3 py-1 bg-accentPurple/20 text-accentPurple border border-accentPurple/30 text-xs font-bold rounded-lg animate-pulse">
-                  Ongoing
+                  Completed
                 </div>
                 
                 <div className="flex flex-col md:flex-row md:items-center justify-between border-b border-white/5 pb-4 mb-6">
