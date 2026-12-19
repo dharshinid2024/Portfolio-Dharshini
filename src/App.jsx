@@ -248,8 +248,8 @@ export default function App() {
       id: 'voting',
       title: 'Online Voting System',
       tech: ['Spring Boot', 'React.js', 'PostgreSQL', 'REST APIs'],
-      status: 'Ongoing',
-      badge: 'In Progress',
+      status: 'Completed',
+      badge: 'Completed',
       desc: 'A secure and transparent online voting platform designed to streamline election processes.',
       features: [
         'Voter Registration', 'Secure Authentication', 'Role-Based Access', 
@@ -271,20 +271,6 @@ export default function App() {
       ],
       outcome: 'Enhanced understanding of full-stack development and real-world application workflows.',
       color: 'border-accentCyan/20 hover:border-accentCyan/50'
-    },
-    {
-      id: 'captcha',
-      title: 'CAPTCHA Generator',
-      tech: ['Python', 'Django', 'HTML', 'CSS', 'JavaScript'],
-      status: 'Completed',
-      desc: 'Designed and developed a CAPTCHA generation system to prevent automated bot attacks and improve web application security.',
-      features: [
-        'Dynamic CAPTCHA Generation', 'Distorted Text Rendering', 
-        'Human Verification Mechanism', 'Spam Prevention', 
-        'Secure Validation Process', 'User-Friendly Interface'
-      ],
-      outcome: 'Improved application security and reduced automated spam submissions.',
-      color: 'border-accentGold/20 hover:border-accentGold/50'
     }
   ];
 
@@ -295,7 +281,7 @@ export default function App() {
   const filteredProjects = projectCategory === 'All'
     ? projectsData
     : projectCategory === 'Ongoing'
-      ? projectsData.filter(p => p.status === 'Ongoing')
+      ? projectsData.filter(p => p.status === 'Completed')
       : projectsData.filter(p => p.status === 'Completed');
 
   return (
@@ -511,7 +497,7 @@ export default function App() {
                     I am <strong className="text-white">Dharshini D</strong>, an Electronics and Communication Engineering student at Sri Eshwar College of Engineering with a strong passion for software development and problem solving.
                   </p>
                   <p className="text-textSecondary leading-relaxed text-sm md:text-base">
-                    My primary interests lie in Java Full Stack Development, Data Structures & Algorithms, Backend Development, and Modern Web Technologies.
+                    My primary interests lie in Java Full Stack Development, Data Structures & Algorithms, Backend Development, and Modern Web Technologies ,Cloud Computing and Artificial Intelligence.
                   </p>
                 </div>
                 
@@ -539,7 +525,7 @@ export default function App() {
                     <span className="text-xs text-textSecondary">SkillRack Solved</span>
                   </div>
                   <div className="p-4 rounded-xl bg-bgPrimary/60 border border-white/5">
-                    <span className="block text-2xl font-bold text-accentPurple">140+</span>
+                    <span className="block text-2xl font-bold text-accentPurple">310+</span>
                     <span className="text-xs text-textSecondary">LeetCode Solved</span>
                   </div>
                 </div>
@@ -581,7 +567,7 @@ export default function App() {
                       B.E. Electronics and Communication Engineering
                     </p>
                     <div className="inline-block px-3 py-1 bg-accentCyan/10 text-accentCyan border border-accentCyan/20 text-xs font-semibold rounded-lg mt-4">
-                      Current CGPA: 7.71
+                      Current CGPA: 7.91
                     </div>
                   </div>
                 </div>
@@ -743,7 +729,7 @@ export default function App() {
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
                   <div className="md:col-span-8 space-y-4">
                     <p className="text-textSecondary leading-relaxed text-sm md:text-base">
-                      Currently undergoing a Java Full Stack Internship focused on developing scalable enterprise web applications using Spring Boot and React.
+                      Completed a Java Full Stack Internship focused on developing scalable enterprise web applications using Spring Boot and React.
                     </p>
                     <div className="space-y-2">
                       <span className="block text-sm font-semibold text-white uppercase tracking-wider">Key Area of Work:</span>
@@ -873,7 +859,7 @@ export default function App() {
             </div>
 
             <div className="flex justify-center space-x-4">
-              {['All', 'Ongoing', 'Completed'].map(cat => (
+              {['All','Completed'].map(cat => (
                 <button
                   key={cat}
                   onClick={() => setProjectCategory(cat)}
@@ -1021,9 +1007,9 @@ export default function App() {
                   <h4 className="text-lg font-bold text-white">LeetCode</h4>
                   
                   <div className="space-y-1.5 text-sm text-textSecondary">
-                    <div className="flex justify-between"><span className="text-xs">Problems Solved:</span><span className="font-semibold text-white">140+</span></div>
-                    <div className="flex justify-between"><span className="text-xs">Contests:</span><span className="font-semibold text-white">13</span></div>
-                    <div className="flex justify-between"><span className="text-xs">Rating:</span><span className="font-semibold text-accentGold">1415</span></div>
+                    <div className="flex justify-between"><span className="text-xs">Problems Solved:</span><span className="font-semibold text-white">310+</span></div>
+                    <div className="flex justify-between"><span className="text-xs">Contests:</span><span className="font-semibold text-white">27</span></div>
+                    <div className="flex justify-between"><span className="text-xs">Rating:</span><span className="font-semibold text-accentGold">1534</span></div>
                   </div>
                 </div>
 
